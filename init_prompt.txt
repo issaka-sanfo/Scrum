@@ -1,0 +1,96 @@
+You are a senior full-stack software engineer.
+
+Create a complete Agile Scrum Kanban Board web application similar to Jira or Trello.
+
+TECH STACK
+- Frontend: React + TypeScript + TailwindCSS
+- Backend: Node.js + Express
+- Database: PostgreSQL
+- ORM: Prisma
+- Realtime updates: WebSockets (Socket.io)
+- Authentication: JWT
+- Containerization: Docker + Docker Compose
+
+APPLICATION FEATURES
+
+1. Project Management
+- Create / edit / delete projects
+- Each project has members and roles
+- Dashboard showing project progress
+
+2. Scrum Board / Kanban Board
+Columns:
+- Backlog
+- Todo
+- In Progress
+- Code Review
+- Testing
+- Done
+
+Tasks should support:
+- Drag and drop between columns
+- Assign users
+- Priority (Low, Medium, High, Critical)
+- Labels / Tags
+- Description with Markdown
+- Attachments
+- Due date
+- Story points
+
+3. Sprint Management
+- Create sprint
+- Add tasks to sprint
+- Start / close sprint
+- Sprint velocity calculation
+- Sprint burndown chart
+
+4. Agile Metrics
+- Burndown chart
+- Velocity chart
+- Cycle time
+- Lead time
+
+5. Collaboration
+- Comments on tasks
+- Activity history
+- Notifications
+- Real-time updates via WebSocket
+
+6. Search and Filters
+- Filter by user
+- Filter by label
+- Filter by priority
+- Full text search
+
+7. UI Requirements
+- Modern UI similar to Jira
+- Responsive design
+- Drag and drop with @dnd-kit
+- Dark / Light mode
+
+8. Architecture
+- Clean architecture
+- Feature-based folder structure
+- Reusable components
+- REST API with proper validation
+- Error handling middleware
+
+9. DevOps
+- Dockerfile for frontend and backend
+- docker-compose.yml for full environment
+- Seed script with demo data
+
+10. Deliverables
+Generate:
+- Full project folder structure
+- Backend API code
+- Database schema (Prisma)
+- Frontend components
+- Example API requests
+- Setup instructions
+- Docker configuration
+- README explaining how to run the project locally
+
+Make sure the project can run with:
+
+docker-compose up
